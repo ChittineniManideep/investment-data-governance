@@ -1,0 +1,437 @@
+security_id,trade_date,break_type,detail,severity
+2,2026-06-02,PRICE_BREAK,Bloomberg 31.42 vs Internal 31.9556 (1.70% diff),CRITICAL
+36,2026-06-02,PRICE_BREAK,Bloomberg 363.56 vs Internal 359.5024 (1.12% diff),CRITICAL
+44,2026-06-02,PRICE_BREAK,Bloomberg 164.41 vs Internal 161.4753 (1.78% diff),CRITICAL
+60,2026-06-02,PRICE_BREAK,Bloomberg 327.46 vs Internal 333.0133 (1.70% diff),CRITICAL
+70,2026-06-02,PRICE_BREAK,Bloomberg 372.68 vs Internal 368.2072 (1.20% diff),CRITICAL
+20,2026-06-03,PRICE_BREAK,Bloomberg 483.6967 vs Internal 475.5572 (1.68% diff),CRITICAL
+94,2026-06-03,PRICE_BREAK,Bloomberg 136.4999 vs Internal 138.1539 (1.21% diff),CRITICAL
+117,2026-06-03,PRICE_BREAK,Bloomberg 358.2951 vs Internal 361.9348 (1.02% diff),CRITICAL
+4,2026-06-04,PRICE_BREAK,Bloomberg 427.9344 vs Internal 423.4173 (1.06% diff),CRITICAL
+64,2026-06-04,PRICE_BREAK,Bloomberg 51.8759 vs Internal 50.9395 (1.81% diff),CRITICAL
+18,2026-06-05,PRICE_BREAK,Bloomberg 379.2519 vs Internal 374.5119 (1.25% diff),CRITICAL
+71,2026-06-05,PRICE_BREAK,Bloomberg 124.1499 vs Internal 122.4928 (1.33% diff),CRITICAL
+100,2026-06-05,PRICE_BREAK,Bloomberg 374.8902 vs Internal 370.7821 (1.10% diff),CRITICAL
+103,2026-06-05,PRICE_BREAK,Bloomberg 314.055 vs Internal 307.9467 (1.94% diff),CRITICAL
+1,2026-06-06,PRICE_BREAK,Bloomberg 81.4778 vs Internal 83.0827 (1.97% diff),CRITICAL
+43,2026-06-06,PRICE_BREAK,Bloomberg 201.3299 vs Internal 199.2099 (1.05% diff),CRITICAL
+48,2026-06-06,PRICE_BREAK,Bloomberg 405.5254 vs Internal 409.8653 (1.07% diff),CRITICAL
+77,2026-06-06,PRICE_BREAK,Bloomberg 116.3078 vs Internal 117.9156 (1.38% diff),CRITICAL
+97,2026-06-06,PRICE_BREAK,Bloomberg 25.6391 vs Internal 25.2273 (1.61% diff),CRITICAL
+108,2026-06-07,PRICE_BREAK,Bloomberg 484.9601 vs Internal 476.5273 (1.74% diff),CRITICAL
+8,2026-06-08,PRICE_BREAK,Bloomberg 272.3045 vs Internal 267.2884 (1.84% diff),CRITICAL
+16,2026-06-08,PRICE_BREAK,Bloomberg 351.2238 vs Internal 357.0351 (1.65% diff),CRITICAL
+35,2026-06-08,PRICE_BREAK,Bloomberg 108.3307 vs Internal 106.5012 (1.69% diff),CRITICAL
+54,2026-06-08,PRICE_BREAK,Bloomberg 112.3271 vs Internal 110.4805 (1.64% diff),CRITICAL
+57,2026-06-08,PRICE_BREAK,Bloomberg 251.0929 vs Internal 247.0549 (1.61% diff),CRITICAL
+119,2026-06-08,PRICE_BREAK,Bloomberg 207.0467 vs Internal 210.3472 (1.59% diff),CRITICAL
+94,2026-06-09,PRICE_BREAK,Bloomberg 134.3856 vs Internal 136.8509 (1.83% diff),CRITICAL
+106,2026-06-09,PRICE_BREAK,Bloomberg 118.0857 vs Internal 116.8555 (1.04% diff),CRITICAL
+17,2026-06-10,PRICE_BREAK,Bloomberg 318.3123 vs Internal 323.3493 (1.58% diff),CRITICAL
+58,2026-06-10,PRICE_BREAK,Bloomberg 397.5479 vs Internal 405.4909 (2.00% diff),CRITICAL
+117,2026-06-10,PRICE_BREAK,Bloomberg 363.707 vs Internal 357.2047 (1.79% diff),CRITICAL
+13,2026-06-11,PRICE_BREAK,Bloomberg 363.955 vs Internal 369.0503 (1.40% diff),CRITICAL
+67,2026-06-11,PRICE_BREAK,Bloomberg 359.1111 vs Internal 352.6027 (1.81% diff),CRITICAL
+73,2026-06-11,PRICE_BREAK,Bloomberg 373.7158 vs Internal 368.5118 (1.39% diff),CRITICAL
+3,2026-06-12,PRICE_BREAK,Bloomberg 59.5707 vs Internal 58.8005 (1.29% diff),CRITICAL
+4,2026-06-12,PRICE_BREAK,Bloomberg 435.4016 vs Internal 442.4998 (1.63% diff),CRITICAL
+27,2026-06-12,PRICE_BREAK,Bloomberg 416.8648 vs Internal 424.4648 (1.82% diff),CRITICAL
+63,2026-06-12,PRICE_BREAK,Bloomberg 18.6484 vs Internal 18.8571 (1.12% diff),CRITICAL
+77,2026-06-12,PRICE_BREAK,Bloomberg 118.1432 vs Internal 116.574 (1.33% diff),CRITICAL
+109,2026-06-12,PRICE_BREAK,Bloomberg 520.875 vs Internal 514.8609 (1.15% diff),CRITICAL
+16,2026-06-13,PRICE_BREAK,Bloomberg 368.1753 vs Internal 364.0635 (1.12% diff),CRITICAL
+57,2026-06-13,PRICE_BREAK,Bloomberg 247.8682 vs Internal 244.2741 (1.45% diff),CRITICAL
+119,2026-06-13,PRICE_BREAK,Bloomberg 210.5129 vs Internal 206.7388 (1.79% diff),CRITICAL
+3,2026-06-15,PRICE_BREAK,Bloomberg 58.3006 vs Internal 59.0464 (1.28% diff),CRITICAL
+9,2026-06-15,PRICE_BREAK,Bloomberg 321.6403 vs Internal 325.1326 (1.09% diff),CRITICAL
+52,2026-06-15,PRICE_BREAK,Bloomberg 417.9682 vs Internal 410.4868 (1.79% diff),CRITICAL
+91,2026-06-15,PRICE_BREAK,Bloomberg 237.5425 vs Internal 234.1962 (1.41% diff),CRITICAL
+95,2026-06-15,PRICE_BREAK,Bloomberg 214.0252 vs Internal 210.1805 (1.80% diff),CRITICAL
+103,2026-06-15,PRICE_BREAK,Bloomberg 312.5117 vs Internal 308.658 (1.23% diff),CRITICAL
+117,2026-06-15,PRICE_BREAK,Bloomberg 370.485 vs Internal 364.6728 (1.57% diff),CRITICAL
+15,2026-06-16,PRICE_BREAK,Bloomberg 172.7258 vs Internal 170.7088 (1.17% diff),CRITICAL
+31,2026-06-16,PRICE_BREAK,Bloomberg 6.0813 vs Internal 5.9655 (1.90% diff),CRITICAL
+37,2026-06-16,PRICE_BREAK,Bloomberg 352.796 vs Internal 348.1788 (1.31% diff),CRITICAL
+44,2026-06-17,PRICE_BREAK,Bloomberg 164.2272 vs Internal 161.9633 (1.38% diff),CRITICAL
+49,2026-06-17,PRICE_BREAK,Bloomberg 53.1269 vs Internal 54.0312 (1.70% diff),CRITICAL
+33,2026-06-18,PRICE_BREAK,Bloomberg 174.0488 vs Internal 172.1743 (1.08% diff),CRITICAL
+54,2026-06-18,PRICE_BREAK,Bloomberg 114.4643 vs Internal 112.6669 (1.57% diff),CRITICAL
+59,2026-06-18,PRICE_BREAK,Bloomberg 475.0758 vs Internal 481.7687 (1.41% diff),CRITICAL
+108,2026-06-18,PRICE_BREAK,Bloomberg 467.3031 vs Internal 476.2732 (1.92% diff),CRITICAL
+20,2026-06-20,PRICE_BREAK,Bloomberg 488.3488 vs Internal 479.704 (1.77% diff),CRITICAL
+39,2026-06-20,PRICE_BREAK,Bloomberg 310.8829 vs Internal 306.9484 (1.27% diff),CRITICAL
+62,2026-06-20,PRICE_BREAK,Bloomberg 360.9897 vs Internal 355.1039 (1.63% diff),CRITICAL
+67,2026-06-20,PRICE_BREAK,Bloomberg 361.4052 vs Internal 357.2759 (1.14% diff),CRITICAL
+70,2026-06-20,PRICE_BREAK,Bloomberg 372.3834 vs Internal 379.8255 (2.00% diff),CRITICAL
+30,2026-06-01,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000031' != security master 'IE00000030',HIGH
+37,2026-06-01,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000038' != security master 'IE00000037',HIGH
+95,2026-06-01,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000096' != security master 'IE00000095',HIGH
+82,2026-06-01,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+44,2026-06-01,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+13,2026-06-01,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+56,2026-06-01,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+10,2026-06-01,PRICE_BREAK,Bloomberg 447.93 vs Refinitiv 435.3979 (2.80% diff),HIGH
+46,2026-06-01,PRICE_BREAK,Bloomberg 266.3 vs Refinitiv 273.6115 (2.75% diff),HIGH
+55,2026-06-01,PRICE_BREAK,Bloomberg 288.65 vs Refinitiv 291.9622 (1.15% diff),HIGH
+112,2026-06-01,PRICE_BREAK,Bloomberg 400.18 vs Refinitiv 390.5472 (2.41% diff),HIGH
+62,2026-06-02,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000063' != security master 'IE00000062',HIGH
+94,2026-06-02,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000095' != security master 'IE00000094',HIGH
+21,2026-06-02,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+2,2026-06-02,PRICE_BREAK,Bloomberg 31.42 vs Refinitiv 31.9556 (1.70% diff),HIGH
+36,2026-06-02,PRICE_BREAK,Bloomberg 363.56 vs Refinitiv 359.5024 (1.12% diff),HIGH
+40,2026-06-02,PRICE_BREAK,Bloomberg 76.8645 vs Refinitiv 78.6099 (2.27% diff),HIGH
+44,2026-06-02,PRICE_BREAK,Bloomberg 164.41 vs Refinitiv 161.4753 (1.78% diff),HIGH
+45,2026-06-02,PRICE_BREAK,Bloomberg 454.4642 vs Refinitiv 447.7602 (1.48% diff),HIGH
+60,2026-06-02,PRICE_BREAK,Bloomberg 327.46 vs Refinitiv 333.0133 (1.70% diff),HIGH
+70,2026-06-02,PRICE_BREAK,Bloomberg 372.68 vs Refinitiv 368.2072 (1.20% diff),HIGH
+107,2026-06-03,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000108' != security master 'IE00000107',HIGH
+79,2026-06-03,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+20,2026-06-03,PRICE_BREAK,Bloomberg 483.6967 vs Refinitiv 475.5572 (1.68% diff),HIGH
+53,2026-06-03,PRICE_BREAK,Bloomberg 348.0272 vs Refinitiv 338.3792 (2.77% diff),HIGH
+94,2026-06-03,PRICE_BREAK,Bloomberg 136.4999 vs Refinitiv 138.1539 (1.21% diff),HIGH
+98,2026-06-03,PRICE_BREAK,Bloomberg 188.9216 vs Refinitiv 185.2918 (1.92% diff),HIGH
+108,2026-06-03,PRICE_BREAK,Bloomberg 486.408 vs Refinitiv 493.154 (1.39% diff),HIGH
+117,2026-06-03,PRICE_BREAK,Bloomberg 358.2951 vs Refinitiv 361.9348 (1.02% diff),HIGH
+32,2026-06-04,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000033' != security master 'IE00000032',HIGH
+99,2026-06-04,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000090' != security master 'IE00000099',HIGH
+112,2026-06-04,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000113' != security master 'IE00000112',HIGH
+4,2026-06-04,PRICE_BREAK,Bloomberg 427.9344 vs Refinitiv 423.4173 (1.06% diff),HIGH
+29,2026-06-04,PRICE_BREAK,Bloomberg 53.4343 vs Refinitiv 52.493 (1.76% diff),HIGH
+63,2026-06-04,PRICE_BREAK,Bloomberg 18.2764 vs Refinitiv 17.8054 (2.58% diff),HIGH
+64,2026-06-04,PRICE_BREAK,Bloomberg 51.8759 vs Refinitiv 50.9395 (1.81% diff),HIGH
+104,2026-06-04,PRICE_BREAK,Bloomberg 500.2311 vs Refinitiv 487.437 (2.56% diff),HIGH
+31,2026-06-05,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000032' != security master 'IE00000031',HIGH
+74,2026-06-05,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000075' != security master 'IE00000074',HIGH
+95,2026-06-05,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000096' != security master 'IE00000095',HIGH
+60,2026-06-05,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+86,2026-06-05,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+98,2026-06-05,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+63,2026-06-05,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+2,2026-06-05,PRICE_BREAK,Bloomberg 32.4823 vs Refinitiv 31.8173 (2.05% diff),HIGH
+18,2026-06-05,PRICE_BREAK,Bloomberg 379.2519 vs Refinitiv 374.5119 (1.25% diff),HIGH
+35,2026-06-05,PRICE_BREAK,Bloomberg 109.0845 vs Refinitiv 107.0805 (1.84% diff),HIGH
+71,2026-06-05,PRICE_BREAK,Bloomberg 124.1499 vs Refinitiv 122.4928 (1.33% diff),HIGH
+88,2026-06-05,PRICE_BREAK,Bloomberg 104.5964 vs Refinitiv 103.0151 (1.51% diff),HIGH
+100,2026-06-05,PRICE_BREAK,Bloomberg 374.8902 vs Refinitiv 370.7821 (1.10% diff),HIGH
+103,2026-06-05,PRICE_BREAK,Bloomberg 314.055 vs Refinitiv 307.9467 (1.94% diff),HIGH
+107,2026-06-05,PRICE_BREAK,Bloomberg 357.6087 vs Refinitiv 347.3329 (2.87% diff),HIGH
+113,2026-06-05,PRICE_BREAK,Bloomberg 487.4803 vs Refinitiv 496.0362 (1.76% diff),HIGH
+117,2026-06-05,PRICE_BREAK,Bloomberg 360.7862 vs Refinitiv 369.4656 (2.41% diff),HIGH
+6,2026-06-06,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000007' != security master 'IE00000006',HIGH
+10,2026-06-06,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000011' != security master 'IE00000010',HIGH
+68,2026-06-06,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000069' != security master 'IE00000068',HIGH
+88,2026-06-06,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+39,2026-06-06,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+100,2026-06-06,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+64,2026-06-06,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+1,2026-06-06,PRICE_BREAK,Bloomberg 81.4778 vs Refinitiv 83.0827 (1.97% diff),HIGH
+3,2026-06-06,PRICE_BREAK,Bloomberg 58.0922 vs Refinitiv 59.5467 (2.50% diff),HIGH
+43,2026-06-06,PRICE_BREAK,Bloomberg 201.3299 vs Refinitiv 199.2099 (1.05% diff),HIGH
+48,2026-06-06,PRICE_BREAK,Bloomberg 405.5254 vs Refinitiv 409.8653 (1.07% diff),HIGH
+77,2026-06-06,PRICE_BREAK,Bloomberg 116.3078 vs Refinitiv 117.9156 (1.38% diff),HIGH
+97,2026-06-06,PRICE_BREAK,Bloomberg 25.6391 vs Refinitiv 25.2273 (1.61% diff),HIGH
+9,2026-06-07,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000000' != security master 'IE00000009',HIGH
+64,2026-06-07,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000065' != security master 'IE00000064',HIGH
+104,2026-06-07,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+84,2026-06-07,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+63,2026-06-07,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+14,2026-06-07,PRICE_BREAK,Bloomberg 415.2372 vs Refinitiv 405.1617 (2.43% diff),HIGH
+108,2026-06-07,PRICE_BREAK,Bloomberg 484.9601 vs Refinitiv 476.5273 (1.74% diff),HIGH
+110,2026-06-07,PRICE_BREAK,Bloomberg 249.8418 vs Refinitiv 256.9764 (2.86% diff),HIGH
+108,2026-06-08,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000109' != security master 'IE00000108',HIGH
+104,2026-06-08,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+11,2026-06-08,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+8,2026-06-08,PRICE_BREAK,Bloomberg 272.3045 vs Refinitiv 267.2884 (1.84% diff),HIGH
+14,2026-06-08,PRICE_BREAK,Bloomberg 415.3184 vs Refinitiv 423.9227 (2.07% diff),HIGH
+16,2026-06-08,PRICE_BREAK,Bloomberg 351.2238 vs Refinitiv 357.0351 (1.65% diff),HIGH
+35,2026-06-08,PRICE_BREAK,Bloomberg 108.3307 vs Refinitiv 106.5012 (1.69% diff),HIGH
+40,2026-06-08,PRICE_BREAK,Bloomberg 78.7877 vs Refinitiv 80.0475 (1.60% diff),HIGH
+41,2026-06-08,PRICE_BREAK,Bloomberg 393.813 vs Refinitiv 400.4873 (1.69% diff),HIGH
+54,2026-06-08,PRICE_BREAK,Bloomberg 112.3271 vs Refinitiv 110.4805 (1.64% diff),HIGH
+57,2026-06-08,PRICE_BREAK,Bloomberg 251.0929 vs Refinitiv 247.0549 (1.61% diff),HIGH
+85,2026-06-08,PRICE_BREAK,Bloomberg 75.4277 vs Refinitiv 77.0583 (2.16% diff),HIGH
+89,2026-06-08,PRICE_BREAK,Bloomberg 345.4327 vs Refinitiv 336.4913 (2.59% diff),HIGH
+117,2026-06-08,PRICE_BREAK,Bloomberg 358.5264 vs Refinitiv 351.5253 (1.95% diff),HIGH
+119,2026-06-08,PRICE_BREAK,Bloomberg 207.0467 vs Refinitiv 210.3472 (1.59% diff),HIGH
+55,2026-06-09,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000056' != security master 'IE00000055',HIGH
+63,2026-06-09,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000064' != security master 'IE00000063',HIGH
+33,2026-06-09,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+45,2026-06-09,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+60,2026-06-09,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+51,2026-06-09,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+64,2026-06-09,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+18,2026-06-09,PRICE_BREAK,Bloomberg 375.4343 vs Refinitiv 379.7106 (1.14% diff),HIGH
+94,2026-06-09,PRICE_BREAK,Bloomberg 134.3856 vs Refinitiv 136.8509 (1.83% diff),HIGH
+101,2026-06-09,PRICE_BREAK,Bloomberg 152.1183 vs Refinitiv 149.3433 (1.82% diff),HIGH
+106,2026-06-09,PRICE_BREAK,Bloomberg 118.0857 vs Refinitiv 116.8555 (1.04% diff),HIGH
+107,2026-06-09,PRICE_BREAK,Bloomberg 362.7211 vs Refinitiv 370.4637 (2.13% diff),HIGH
+120,2026-06-09,PRICE_BREAK,Bloomberg 255.993 vs Refinitiv 250.5041 (2.14% diff),HIGH
+43,2026-06-10,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000044' != security master 'IE00000043',HIGH
+64,2026-06-10,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000065' != security master 'IE00000064',HIGH
+119,2026-06-10,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000110' != security master 'IE00000119',HIGH
+3,2026-06-10,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+61,2026-06-10,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+17,2026-06-10,PRICE_BREAK,Bloomberg 318.3123 vs Refinitiv 323.3493 (1.58% diff),HIGH
+58,2026-06-10,PRICE_BREAK,Bloomberg 397.5479 vs Refinitiv 405.4909 (2.00% diff),HIGH
+72,2026-06-10,PRICE_BREAK,Bloomberg 34.7437 vs Refinitiv 34.2233 (1.50% diff),HIGH
+91,2026-06-10,PRICE_BREAK,Bloomberg 233.9136 vs Refinitiv 239.9965 (2.60% diff),HIGH
+106,2026-06-10,PRICE_BREAK,Bloomberg 118.7374 vs Refinitiv 115.7816 (2.49% diff),HIGH
+117,2026-06-10,PRICE_BREAK,Bloomberg 363.707 vs Refinitiv 357.2047 (1.79% diff),HIGH
+40,2026-06-11,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000041' != security master 'IE00000040',HIGH
+29,2026-06-11,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+20,2026-06-11,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+32,2026-06-11,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+13,2026-06-11,PRICE_BREAK,Bloomberg 363.955 vs Refinitiv 369.0503 (1.40% diff),HIGH
+17,2026-06-11,PRICE_BREAK,Bloomberg 325.7043 vs Refinitiv 317.5278 (2.51% diff),HIGH
+55,2026-06-11,PRICE_BREAK,Bloomberg 297.5733 vs Refinitiv 289.8678 (2.59% diff),HIGH
+67,2026-06-11,PRICE_BREAK,Bloomberg 359.1111 vs Refinitiv 352.6027 (1.81% diff),HIGH
+73,2026-06-11,PRICE_BREAK,Bloomberg 373.7158 vs Refinitiv 368.5118 (1.39% diff),HIGH
+87,2026-06-11,PRICE_BREAK,Bloomberg 137.2584 vs Refinitiv 141.1745 (2.85% diff),HIGH
+93,2026-06-11,PRICE_BREAK,Bloomberg 196.6986 vs Refinitiv 200.8198 (2.10% diff),HIGH
+40,2026-06-12,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000041' != security master 'IE00000040',HIGH
+47,2026-06-12,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+52,2026-06-12,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+93,2026-06-12,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+3,2026-06-12,PRICE_BREAK,Bloomberg 59.5707 vs Refinitiv 58.8005 (1.29% diff),HIGH
+4,2026-06-12,PRICE_BREAK,Bloomberg 435.4016 vs Refinitiv 442.4998 (1.63% diff),HIGH
+27,2026-06-12,PRICE_BREAK,Bloomberg 416.8648 vs Refinitiv 424.4648 (1.82% diff),HIGH
+63,2026-06-12,PRICE_BREAK,Bloomberg 18.6484 vs Refinitiv 18.8571 (1.12% diff),HIGH
+77,2026-06-12,PRICE_BREAK,Bloomberg 118.1432 vs Refinitiv 116.574 (1.33% diff),HIGH
+83,2026-06-12,PRICE_BREAK,Bloomberg 263.0844 vs Refinitiv 255.612 (2.84% diff),HIGH
+104,2026-06-12,PRICE_BREAK,Bloomberg 495.4016 vs Refinitiv 501.9133 (1.31% diff),HIGH
+109,2026-06-12,PRICE_BREAK,Bloomberg 520.875 vs Refinitiv 514.8609 (1.15% diff),HIGH
+110,2026-06-12,PRICE_BREAK,Bloomberg 252.7889 vs Refinitiv 248.2512 (1.80% diff),HIGH
+1,2026-06-13,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+45,2026-06-13,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+25,2026-06-13,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+16,2026-06-13,PRICE_BREAK,Bloomberg 368.1753 vs Refinitiv 364.0635 (1.12% diff),HIGH
+57,2026-06-13,PRICE_BREAK,Bloomberg 247.8682 vs Refinitiv 244.2741 (1.45% diff),HIGH
+119,2026-06-13,PRICE_BREAK,Bloomberg 210.5129 vs Refinitiv 206.7388 (1.79% diff),HIGH
+38,2026-06-14,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000039' != security master 'IE00000038',HIGH
+103,2026-06-14,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000104' != security master 'IE00000103',HIGH
+50,2026-06-14,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+51,2026-06-14,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+29,2026-06-14,PRICE_BREAK,Bloomberg 50.0816 vs Refinitiv 51.2577 (2.35% diff),HIGH
+65,2026-06-14,PRICE_BREAK,Bloomberg 250.9155 vs Refinitiv 246.1518 (1.90% diff),HIGH
+69,2026-06-14,PRICE_BREAK,Bloomberg 340.9317 vs Refinitiv 349.2731 (2.45% diff),HIGH
+1,2026-06-15,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000002' != security master 'IE00000001',HIGH
+26,2026-06-15,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000027' != security master 'IE00000026',HIGH
+32,2026-06-15,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000033' != security master 'IE00000032',HIGH
+69,2026-06-15,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000060' != security master 'IE00000069',HIGH
+113,2026-06-15,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000114' != security master 'IE00000113',HIGH
+50,2026-06-15,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+34,2026-06-15,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+3,2026-06-15,PRICE_BREAK,Bloomberg 58.3006 vs Refinitiv 59.0464 (1.28% diff),HIGH
+9,2026-06-15,PRICE_BREAK,Bloomberg 321.6403 vs Refinitiv 325.1326 (1.09% diff),HIGH
+21,2026-06-15,PRICE_BREAK,Bloomberg 170.0119 vs Refinitiv 171.8137 (1.06% diff),HIGH
+35,2026-06-15,PRICE_BREAK,Bloomberg 107.6441 vs Refinitiv 109.0203 (1.28% diff),HIGH
+52,2026-06-15,PRICE_BREAK,Bloomberg 417.9682 vs Refinitiv 410.4868 (1.79% diff),HIGH
+61,2026-06-15,PRICE_BREAK,Bloomberg 204.6406 vs Refinitiv 207.1746 (1.24% diff),HIGH
+64,2026-06-15,PRICE_BREAK,Bloomberg 51.725 vs Refinitiv 50.3833 (2.59% diff),HIGH
+76,2026-06-15,PRICE_BREAK,Bloomberg 160.506 vs Refinitiv 157.8317 (1.67% diff),HIGH
+91,2026-06-15,PRICE_BREAK,Bloomberg 237.5425 vs Refinitiv 234.1962 (1.41% diff),HIGH
+95,2026-06-15,PRICE_BREAK,Bloomberg 214.0252 vs Refinitiv 210.1805 (1.80% diff),HIGH
+103,2026-06-15,PRICE_BREAK,Bloomberg 312.5117 vs Refinitiv 308.658 (1.23% diff),HIGH
+117,2026-06-15,PRICE_BREAK,Bloomberg 370.485 vs Refinitiv 364.6728 (1.57% diff),HIGH
+12,2026-06-16,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000013' != security master 'IE00000012',HIGH
+96,2026-06-16,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000097' != security master 'IE00000096',HIGH
+50,2026-06-16,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+6,2026-06-16,PRICE_BREAK,Bloomberg 220.2338 vs Refinitiv 215.1586 (2.30% diff),HIGH
+15,2026-06-16,PRICE_BREAK,Bloomberg 172.7258 vs Refinitiv 170.7088 (1.17% diff),HIGH
+25,2026-06-16,PRICE_BREAK,Bloomberg 465.9332 vs Refinitiv 472.8438 (1.48% diff),HIGH
+31,2026-06-16,PRICE_BREAK,Bloomberg 6.0813 vs Refinitiv 5.9655 (1.90% diff),HIGH
+37,2026-06-16,PRICE_BREAK,Bloomberg 352.796 vs Refinitiv 348.1788 (1.31% diff),HIGH
+60,2026-06-16,PRICE_BREAK,Bloomberg 320.5646 vs Refinitiv 326.1217 (1.73% diff),HIGH
+66,2026-06-16,PRICE_BREAK,Bloomberg 185.72 vs Refinitiv 189.4855 (2.03% diff),HIGH
+73,2026-06-16,PRICE_BREAK,Bloomberg 371.9506 vs Refinitiv 382.4848 (2.83% diff),HIGH
+76,2026-06-16,PRICE_BREAK,Bloomberg 158.4338 vs Refinitiv 156.6365 (1.13% diff),HIGH
+98,2026-06-16,PRICE_BREAK,Bloomberg 195.518 vs Refinitiv 199.6183 (2.10% diff),HIGH
+103,2026-06-16,PRICE_BREAK,Bloomberg 306.9841 vs Refinitiv 298.8686 (2.64% diff),HIGH
+112,2026-06-16,PRICE_BREAK,Bloomberg 395.0236 vs Refinitiv 400.5868 (1.41% diff),HIGH
+18,2026-06-17,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+114,2026-06-17,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+4,2026-06-17,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+107,2026-06-17,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+15,2026-06-17,PRICE_BREAK,Bloomberg 173.788 vs Refinitiv 176.0078 (1.28% diff),HIGH
+20,2026-06-17,PRICE_BREAK,Bloomberg 488.0447 vs Refinitiv 499.9787 (2.45% diff),HIGH
+44,2026-06-17,PRICE_BREAK,Bloomberg 164.2272 vs Refinitiv 161.9633 (1.38% diff),HIGH
+49,2026-06-17,PRICE_BREAK,Bloomberg 53.1269 vs Refinitiv 54.0312 (1.70% diff),HIGH
+51,2026-06-17,PRICE_BREAK,Bloomberg 16.2463 vs Refinitiv 16.0093 (1.46% diff),HIGH
+102,2026-06-17,PRICE_BREAK,Bloomberg 282.8438 vs Refinitiv 275.8463 (2.47% diff),HIGH
+4,2026-06-18,IDENTIFIER_MISMATCH,Internal feed ISIN 'IE00000005' != security master 'IE00000004',HIGH
+3,2026-06-18,PRICE_BREAK,Bloomberg 59.9285 vs Refinitiv 59.1262 (1.34% diff),HIGH
+33,2026-06-18,PRICE_BREAK,Bloomberg 174.0488 vs Refinitiv 172.1743 (1.08% diff),HIGH
+48,2026-06-18,PRICE_BREAK,Bloomberg 401.665 vs Refinitiv 395.2221 (1.60% diff),HIGH
+54,2026-06-18,PRICE_BREAK,Bloomberg 114.4643 vs Refinitiv 112.6669 (1.57% diff),HIGH
+59,2026-06-18,PRICE_BREAK,Bloomberg 475.0758 vs Refinitiv 481.7687 (1.41% diff),HIGH
+98,2026-06-18,PRICE_BREAK,Bloomberg 193.0003 vs Refinitiv 197.8189 (2.50% diff),HIGH
+108,2026-06-18,PRICE_BREAK,Bloomberg 467.3031 vs Refinitiv 476.2732 (1.92% diff),HIGH
+115,2026-06-18,PRICE_BREAK,Bloomberg 229.1186 vs Refinitiv 232.7 (1.56% diff),HIGH
+119,2026-06-18,PRICE_BREAK,Bloomberg 207.8342 vs Refinitiv 202.9951 (2.33% diff),HIGH
+120,2026-06-18,PRICE_BREAK,Bloomberg 256.9712 vs Refinitiv 253.5741 (1.32% diff),HIGH
+109,2026-06-20,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+120,2026-06-20,MISSING_FEED,"Present in Bloomberg, missing from Internal",HIGH
+9,2026-06-20,PRICE_BREAK,Bloomberg 321.1629 vs Refinitiv 313.6516 (2.34% diff),HIGH
+20,2026-06-20,PRICE_BREAK,Bloomberg 488.3488 vs Refinitiv 479.704 (1.77% diff),HIGH
+39,2026-06-20,PRICE_BREAK,Bloomberg 310.8829 vs Refinitiv 306.9484 (1.27% diff),HIGH
+62,2026-06-20,PRICE_BREAK,Bloomberg 360.9897 vs Refinitiv 355.1039 (1.63% diff),HIGH
+67,2026-06-20,PRICE_BREAK,Bloomberg 361.4052 vs Refinitiv 357.2759 (1.14% diff),HIGH
+70,2026-06-20,PRICE_BREAK,Bloomberg 372.3834 vs Refinitiv 379.8255 (2.00% diff),HIGH
+78,2026-06-20,PRICE_BREAK,Bloomberg 260.4924 vs Refinitiv 256.8992 (1.38% diff),HIGH
+82,2026-06-01,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+44,2026-06-01,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+13,2026-06-01,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+56,2026-06-01,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+2,2026-06-02,STALE_PRICE,Bloomberg price unchanged from prior day (31.42),MEDIUM
+8,2026-06-02,STALE_PRICE,Bloomberg price unchanged from prior day (274.11),MEDIUM
+36,2026-06-02,STALE_PRICE,Bloomberg price unchanged from prior day (363.56),MEDIUM
+44,2026-06-02,STALE_PRICE,Bloomberg price unchanged from prior day (164.41),MEDIUM
+60,2026-06-02,STALE_PRICE,Bloomberg price unchanged from prior day (327.46),MEDIUM
+70,2026-06-02,STALE_PRICE,Bloomberg price unchanged from prior day (372.68),MEDIUM
+21,2026-06-02,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+20,2026-06-03,STALE_PRICE,Bloomberg price unchanged from prior day (483.6967),MEDIUM
+94,2026-06-03,STALE_PRICE,Bloomberg price unchanged from prior day (136.4999),MEDIUM
+117,2026-06-03,STALE_PRICE,Bloomberg price unchanged from prior day (358.2951),MEDIUM
+79,2026-06-03,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+4,2026-06-04,STALE_PRICE,Bloomberg price unchanged from prior day (427.9344),MEDIUM
+28,2026-06-04,STALE_PRICE,Bloomberg price unchanged from prior day (159.0085),MEDIUM
+64,2026-06-04,STALE_PRICE,Bloomberg price unchanged from prior day (51.8759),MEDIUM
+112,2026-06-04,STALE_PRICE,Bloomberg price unchanged from prior day (406.1902),MEDIUM
+12,2026-06-05,STALE_PRICE,Bloomberg price unchanged from prior day (471.3633),MEDIUM
+18,2026-06-05,STALE_PRICE,Bloomberg price unchanged from prior day (379.2519),MEDIUM
+53,2026-06-05,STALE_PRICE,Bloomberg price unchanged from prior day (350.484),MEDIUM
+71,2026-06-05,STALE_PRICE,Bloomberg price unchanged from prior day (124.1499),MEDIUM
+100,2026-06-05,STALE_PRICE,Bloomberg price unchanged from prior day (374.8902),MEDIUM
+103,2026-06-05,STALE_PRICE,Bloomberg price unchanged from prior day (314.055),MEDIUM
+60,2026-06-05,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+86,2026-06-05,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+98,2026-06-05,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+63,2026-06-05,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+1,2026-06-06,STALE_PRICE,Bloomberg price unchanged from prior day (81.4778),MEDIUM
+43,2026-06-06,STALE_PRICE,Bloomberg price unchanged from prior day (201.3299),MEDIUM
+48,2026-06-06,STALE_PRICE,Bloomberg price unchanged from prior day (405.5254),MEDIUM
+64,2026-06-06,STALE_PRICE,Bloomberg price unchanged from prior day (51.3813),MEDIUM
+77,2026-06-06,STALE_PRICE,Bloomberg price unchanged from prior day (116.3078),MEDIUM
+89,2026-06-06,STALE_PRICE,Bloomberg price unchanged from prior day (340.2017),MEDIUM
+97,2026-06-06,STALE_PRICE,Bloomberg price unchanged from prior day (25.6391),MEDIUM
+88,2026-06-06,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+39,2026-06-06,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+100,2026-06-06,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+64,2026-06-06,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+108,2026-06-07,STALE_PRICE,Bloomberg price unchanged from prior day (484.9601),MEDIUM
+104,2026-06-07,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+84,2026-06-07,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+63,2026-06-07,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+8,2026-06-08,STALE_PRICE,Bloomberg price unchanged from prior day (272.3045),MEDIUM
+16,2026-06-08,STALE_PRICE,Bloomberg price unchanged from prior day (351.2238),MEDIUM
+35,2026-06-08,STALE_PRICE,Bloomberg price unchanged from prior day (108.3307),MEDIUM
+54,2026-06-08,STALE_PRICE,Bloomberg price unchanged from prior day (112.3271),MEDIUM
+57,2026-06-08,STALE_PRICE,Bloomberg price unchanged from prior day (251.0929),MEDIUM
+102,2026-06-08,STALE_PRICE,Bloomberg price unchanged from prior day (269.9511),MEDIUM
+119,2026-06-08,STALE_PRICE,Bloomberg price unchanged from prior day (207.0467),MEDIUM
+104,2026-06-08,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+11,2026-06-08,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+81,2026-06-09,STALE_PRICE,Bloomberg price unchanged from prior day (160.1355),MEDIUM
+94,2026-06-09,STALE_PRICE,Bloomberg price unchanged from prior day (134.3856),MEDIUM
+106,2026-06-09,STALE_PRICE,Bloomberg price unchanged from prior day (118.0857),MEDIUM
+33,2026-06-09,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+45,2026-06-09,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+60,2026-06-09,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+51,2026-06-09,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+64,2026-06-09,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+17,2026-06-10,STALE_PRICE,Bloomberg price unchanged from prior day (318.3123),MEDIUM
+27,2026-06-10,STALE_PRICE,Bloomberg price unchanged from prior day (418.6392),MEDIUM
+38,2026-06-10,STALE_PRICE,Bloomberg price unchanged from prior day (58.7623),MEDIUM
+49,2026-06-10,STALE_PRICE,Bloomberg price unchanged from prior day (53.6731),MEDIUM
+58,2026-06-10,STALE_PRICE,Bloomberg price unchanged from prior day (397.5479),MEDIUM
+117,2026-06-10,STALE_PRICE,Bloomberg price unchanged from prior day (363.707),MEDIUM
+3,2026-06-10,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+61,2026-06-10,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+13,2026-06-11,STALE_PRICE,Bloomberg price unchanged from prior day (363.955),MEDIUM
+14,2026-06-11,STALE_PRICE,Bloomberg price unchanged from prior day (404.9268),MEDIUM
+54,2026-06-11,STALE_PRICE,Bloomberg price unchanged from prior day (111.3377),MEDIUM
+67,2026-06-11,STALE_PRICE,Bloomberg price unchanged from prior day (359.1111),MEDIUM
+73,2026-06-11,STALE_PRICE,Bloomberg price unchanged from prior day (373.7158),MEDIUM
+29,2026-06-11,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+20,2026-06-11,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+32,2026-06-11,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+3,2026-06-12,STALE_PRICE,Bloomberg price unchanged from prior day (59.5707),MEDIUM
+4,2026-06-12,STALE_PRICE,Bloomberg price unchanged from prior day (435.4016),MEDIUM
+21,2026-06-12,STALE_PRICE,Bloomberg price unchanged from prior day (174.2634),MEDIUM
+24,2026-06-12,STALE_PRICE,Bloomberg price unchanged from prior day (427.2558),MEDIUM
+27,2026-06-12,STALE_PRICE,Bloomberg price unchanged from prior day (416.8648),MEDIUM
+63,2026-06-12,STALE_PRICE,Bloomberg price unchanged from prior day (18.6484),MEDIUM
+77,2026-06-12,STALE_PRICE,Bloomberg price unchanged from prior day (118.1432),MEDIUM
+80,2026-06-12,STALE_PRICE,Bloomberg price unchanged from prior day (402.2332),MEDIUM
+102,2026-06-12,STALE_PRICE,Bloomberg price unchanged from prior day (269.5687),MEDIUM
+109,2026-06-12,STALE_PRICE,Bloomberg price unchanged from prior day (520.875),MEDIUM
+47,2026-06-12,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+52,2026-06-12,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+93,2026-06-12,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+16,2026-06-13,STALE_PRICE,Bloomberg price unchanged from prior day (368.1753),MEDIUM
+57,2026-06-13,STALE_PRICE,Bloomberg price unchanged from prior day (247.8682),MEDIUM
+84,2026-06-13,STALE_PRICE,Bloomberg price unchanged from prior day (223.592),MEDIUM
+93,2026-06-13,STALE_PRICE,Bloomberg price unchanged from prior day (197.5128),MEDIUM
+101,2026-06-13,STALE_PRICE,Bloomberg price unchanged from prior day (152.076),MEDIUM
+104,2026-06-13,STALE_PRICE,Bloomberg price unchanged from prior day (495.4016),MEDIUM
+119,2026-06-13,STALE_PRICE,Bloomberg price unchanged from prior day (210.5129),MEDIUM
+1,2026-06-13,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+45,2026-06-13,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+25,2026-06-13,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+5,2026-06-14,STALE_PRICE,Bloomberg price unchanged from prior day (467.7825),MEDIUM
+8,2026-06-14,STALE_PRICE,Bloomberg price unchanged from prior day (272.2472),MEDIUM
+18,2026-06-14,STALE_PRICE,Bloomberg price unchanged from prior day (388.847),MEDIUM
+20,2026-06-14,STALE_PRICE,Bloomberg price unchanged from prior day (485.5549),MEDIUM
+30,2026-06-14,STALE_PRICE,Bloomberg price unchanged from prior day (241.991),MEDIUM
+42,2026-06-14,STALE_PRICE,Bloomberg price unchanged from prior day (271.4556),MEDIUM
+50,2026-06-14,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+51,2026-06-14,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+3,2026-06-15,STALE_PRICE,Bloomberg price unchanged from prior day (58.3006),MEDIUM
+9,2026-06-15,STALE_PRICE,Bloomberg price unchanged from prior day (321.6403),MEDIUM
+29,2026-06-15,STALE_PRICE,Bloomberg price unchanged from prior day (50.0816),MEDIUM
+48,2026-06-15,STALE_PRICE,Bloomberg price unchanged from prior day (408.7897),MEDIUM
+52,2026-06-15,STALE_PRICE,Bloomberg price unchanged from prior day (417.9682),MEDIUM
+60,2026-06-15,STALE_PRICE,Bloomberg price unchanged from prior day (318.7179),MEDIUM
+91,2026-06-15,STALE_PRICE,Bloomberg price unchanged from prior day (237.5425),MEDIUM
+95,2026-06-15,STALE_PRICE,Bloomberg price unchanged from prior day (214.0252),MEDIUM
+103,2026-06-15,STALE_PRICE,Bloomberg price unchanged from prior day (312.5117),MEDIUM
+117,2026-06-15,STALE_PRICE,Bloomberg price unchanged from prior day (370.485),MEDIUM
+50,2026-06-15,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+34,2026-06-15,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+15,2026-06-16,STALE_PRICE,Bloomberg price unchanged from prior day (172.7258),MEDIUM
+31,2026-06-16,STALE_PRICE,Bloomberg price unchanged from prior day (6.0813),MEDIUM
+37,2026-06-16,STALE_PRICE,Bloomberg price unchanged from prior day (352.796),MEDIUM
+65,2026-06-16,STALE_PRICE,Bloomberg price unchanged from prior day (251.8346),MEDIUM
+88,2026-06-16,STALE_PRICE,Bloomberg price unchanged from prior day (106.1153),MEDIUM
+50,2026-06-16,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+2,2026-06-17,STALE_PRICE,Bloomberg price unchanged from prior day (32.3208),MEDIUM
+44,2026-06-17,STALE_PRICE,Bloomberg price unchanged from prior day (164.2272),MEDIUM
+46,2026-06-17,STALE_PRICE,Bloomberg price unchanged from prior day (272.8435),MEDIUM
+49,2026-06-17,STALE_PRICE,Bloomberg price unchanged from prior day (53.1269),MEDIUM
+72,2026-06-17,STALE_PRICE,Bloomberg price unchanged from prior day (35.1865),MEDIUM
+76,2026-06-17,STALE_PRICE,Bloomberg price unchanged from prior day (158.4338),MEDIUM
+111,2026-06-17,STALE_PRICE,Bloomberg price unchanged from prior day (188.9124),MEDIUM
+18,2026-06-17,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+114,2026-06-17,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+4,2026-06-17,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+107,2026-06-17,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+23,2026-06-18,STALE_PRICE,Bloomberg price unchanged from prior day (173.338),MEDIUM
+33,2026-06-18,STALE_PRICE,Bloomberg price unchanged from prior day (174.0488),MEDIUM
+54,2026-06-18,STALE_PRICE,Bloomberg price unchanged from prior day (114.4643),MEDIUM
+59,2026-06-18,STALE_PRICE,Bloomberg price unchanged from prior day (475.0758),MEDIUM
+108,2026-06-18,STALE_PRICE,Bloomberg price unchanged from prior day (467.3031),MEDIUM
+45,2026-06-19,STALE_PRICE,Bloomberg price unchanged from prior day (470.1921),MEDIUM
+78,2026-06-19,STALE_PRICE,Bloomberg price unchanged from prior day (255.8206),MEDIUM
+85,2026-06-19,STALE_PRICE,Bloomberg price unchanged from prior day (75.5932),MEDIUM
+9,2026-06-20,STALE_PRICE,Bloomberg price unchanged from prior day (321.1629),MEDIUM
+20,2026-06-20,STALE_PRICE,Bloomberg price unchanged from prior day (488.3488),MEDIUM
+39,2026-06-20,STALE_PRICE,Bloomberg price unchanged from prior day (310.8829),MEDIUM
+43,2026-06-20,STALE_PRICE,Bloomberg price unchanged from prior day (197.512),MEDIUM
+51,2026-06-20,STALE_PRICE,Bloomberg price unchanged from prior day (16.4933),MEDIUM
+62,2026-06-20,STALE_PRICE,Bloomberg price unchanged from prior day (360.9897),MEDIUM
+67,2026-06-20,STALE_PRICE,Bloomberg price unchanged from prior day (361.4052),MEDIUM
+70,2026-06-20,STALE_PRICE,Bloomberg price unchanged from prior day (372.3834),MEDIUM
+89,2026-06-20,STALE_PRICE,Bloomberg price unchanged from prior day (363.4764),MEDIUM
+118,2026-06-20,STALE_PRICE,Bloomberg price unchanged from prior day (190.9096),MEDIUM
+109,2026-06-20,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM
+120,2026-06-20,MISSING_FEED,"Present in Bloomberg, missing from Refinitiv",MEDIUM

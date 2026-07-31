@@ -1,0 +1,26 @@
+fund_id,fund_isin,fund_name,share_class,base_currency,nav_frequency,launch_date,domicile
+1,IE00001001,Solaris Group Global Equity Fund,A Acc,GBP,Weekly,2021-11-10,LU
+2,IE00001002,Solaris Group Growth Fund,I Acc,JPY,Daily,2023-08-16,LU
+3,IE00001003,Solaris Group Balanced Fund,A Inc,USD,Weekly,2023-06-10,LU
+4,IE00001004,Fenwick Industries Growth Fund,R Acc,JPY,Daily,2023-06-03,LU
+5,IE00001005,Ballymore Capital Growth Fund,A Inc,CHF,Daily,2023-07-15,IE
+6,IE00001006,Northgate plc Global Equity Fund,A Acc,EUR,Daily,2021-07-06,LU
+7,IE00001007,Castleview Ltd Growth Fund,A Acc,USD,Weekly,2023-10-14,IE
+8,IE00001008,Trident Utilities Growth Fund,I Acc,CHF,Weekly,2022-03-16,LU
+9,IE00001009,Northgate plc Growth Fund,A Acc,EUR,Weekly,2025-01-07,LU
+10,IE00001010,Ballymore Capital Growth Fund,A Inc,CHF,Weekly,2022-06-18,LU
+11,IE00001011,Meridian Corp Growth Fund,R Acc,USD,Weekly,2019-11-07,LU
+12,IE00001012,Solaris Group Balanced Fund,I Acc,CHF,Daily,2018-11-03,LU
+13,IE00001013,Solaris Group Global Equity Fund,A Acc,CHF,Daily,2020-09-20,IE
+14,IE00001014,Ardan Holdings Balanced Fund,A Inc,EUR,Weekly,2021-11-08,LU
+15,IE00001015,Castleview Ltd Bond Fund,A Acc,GBP,Weekly,2022-11-01,LU
+16,IE00001016,Ardan Holdings Bond Fund,A Acc,EUR,Daily,2024-09-20,LU
+17,IE00001017,Trident Utilities Global Equity Fund,I Acc,CHF,Weekly,2024-06-08,LU
+18,IE00001018,Northgate plc Growth Fund,I Acc,USD,Daily,2022-04-01,LU
+19,IE00001019,Trident Utilities Balanced Fund,A Acc,JPY,Daily,2021-07-13,IE
+20,IE00001020,Solaris Group Global Equity Fund,A Acc,EUR,Weekly,2019-09-23,LU
+21,IE00001021,Northgate plc Global Equity Fund,A Acc,EUR,Weekly,2018-12-02,IE
+22,IE00001022,Solaris Group Growth Fund,R Acc,CHF,Weekly,2023-12-25,IE
+23,IE00001023,Northgate plc Global Equity Fund,R Acc,JPY,Daily,2019-11-20,IE
+24,IE00001024,Fenwick Industries Balanced Fund,I Acc,JPY,Weekly,2021-09-28,LU
+25,IE00001025,Fenwick Industries Income Fund,R Acc,USD,Daily,2023-03-05,IE
