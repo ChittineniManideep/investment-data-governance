@@ -68,7 +68,3 @@ skill the JD is testing for once you read past the "Financial Services" line ite
 
 All security, fund, and pricing data is synthetic and illustrative — not derived from
 any specific firm, vendor, or confidential source.
-
-## Author
-
-Siva Kumar Thandra — Data Analyst, MSc Data Analytics (TU Dublin)
