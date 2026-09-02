@@ -6,15 +6,6 @@ and pipeline-monitoring job applied to the investment domain — the assessment 
 every core data-operations skill as a full match, with three gaps specific to the
 domain. This project closes those three.
 
-## Gap → deliverable
-
-| Gap flagged | Status | Closed by |
-|---|---|---|
-| **Financial services experience (1+ yr)** | ❌ Gap | The whole project — every piece below is investment-domain data operations work, not a generic analytics exercise |
-| **Investment data feeds (Bloomberg/Refinitiv/FactSet-type)** | 🟡 Partial | `reconciliation/` — a working multi-vendor feed reconciliation engine (Bloomberg-style, Refinitiv-style, internal) with real, varied price/identifier breaks |
-| **Investment products (funds, securities, static/dynamic attributes)** | ❌ Gap | `data/` + `dq_rules/` — a security master and fund static dataset with the actual attributes (ISIN/SEDOL/CUSIP, coupon, maturity, NAV frequency, share class) a real data ops team governs |
-| **System/UAT testing** | 🟡 Partial | `uat/uat_test_plan.md` — a full UAT test plan for onboarding a new vendor feed, including seeded-break test cases and a defect log template |
-
 ## Structure
 
 ```
